@@ -1,0 +1,295 @@
+{
+  "hero": {
+    "title": "I'm <span class=\"highlight\">Sayan Paul</span>",
+    "subtitle": "<b>Aspiring Developer &amp; AI Enthusiast</b>",
+    "description": "I create exceptional digital experiences through innovative web development and cutting-edge AI integration. Passionate about building solutions that make a real impact.",
+    "availability": "Available for opportunities",
+    "stats": [
+      {
+        "value": 3,
+        "label": "Projects"
+      },
+      {
+        "value": 200,
+        "label": "Alerts Handled"
+      },
+      {
+        "value": 2,
+        "label": "Certifications"
+      }
+    ]
+  },
+  "about": {
+    "paragraphs": [
+      "Hello! I'm Sayan, a passionate developer who enjoys creating things that live on the internet. My journey in web development began with curiosity and has evolved into a deep commitment to excellence.",
+      "As a 2nd-year <strong>Electronics & Communication Engineering</strong> student at MAKAUT, I've built a strong foundation in programming and full-stack development, consistently ranking in the <strong>top 10%</strong> of my batch.",
+      "Today, I focus on building accessible, inclusive products and digital experiences that make a difference. My expertise spans across modern web technologies, AI integration, and user-centered design principles."
+    ],
+    "technologies": [
+      {
+        "icon": "fab fa-js-square",
+        "name": "JavaScript"
+      },
+      {
+        "icon": "fab fa-react",
+        "name": "HTML5, CSS"
+      },
+      {
+        "icon": "fab fa-node-js",
+        "name": "Node.js"
+      },
+      {
+        "icon": "fab fa-python",
+        "name": "Python"
+      },
+      {
+        "icon": "fas fa-database",
+        "name": "Supabase"
+      },
+      {
+        "icon": "fas fa-code",
+        "name": "C++"
+      },
+      {
+        "icon": "fas fa-robot",
+        "name": "Generative AI"
+      }
+    ]
+  },
+  "skills": [
+    {
+      "title": "Expert",
+      "subtitle": "Mastered Technologies",
+      "level": "Advanced",
+      "icon": "fas fa-crown",
+      "items": [
+        {
+          "name": "HTML/CSS",
+          "description": "Designed 3 responsive sites with modern layouts",
+          "icon": "fab fa-html5"
+        },
+        {
+          "name": "Generative AI & GitHub",
+          "description": "Certified in Generative AI applications",
+          "icon": "fas fa-robot"
+        }
+      ]
+    },
+    {
+      "title": "Proficient",
+      "subtitle": "Strong Foundation",
+      "level": "Intermediate",
+      "icon": "fas fa-code",
+      "items": [
+        {
+          "name": "C++",
+          "description": "Data structures with performance optimization",
+          "icon": "fas fa-code"
+        },
+        {
+          "name": "Python",
+          "description": "AI and data processing projects",
+          "icon": "fab fa-python"
+        }
+      ]
+    },
+    {
+      "title": "Learning",
+      "subtitle": "Expanding Horizons",
+      "level": "Growing",
+      "icon": "fas fa-seedling",
+      "items": [
+        {
+          "name": "JavaScript",
+          "description": "Built Safe Space UI with 95% test coverage",
+          "icon": "fab fa-js-square"
+        },
+        {
+          "name": "Node.js & Supabase",
+          "description": "Real-time API for campus applications",
+          "icon": "fas fa-server"
+        }
+      ]
+    }
+  ],
+  "services": [
+    {
+      "icon": "fas fa-server",
+      "title": "Backend Development",
+      "description": "Building python based backend systems with a focus on performance and scalability. also familier with Node.js , C++ and Supabase for real-time applications.",
+      "tags": [
+        "Node.js",
+        "Python",
+        "C++"
+      ]
+    },
+    {
+      "icon": "fas fa-robot",
+      "title": "Generative AI Solutions",
+      "description": "Implementing cutting-edge AI technologies to solve real-world problems. Specialized in AI integration, prompt engineering, and intelligent automation.",
+      "tags": [
+        "API Integration",
+        "Prompt Engineering",
+        "Fully functional websites"
+      ]
+    },
+    {
+      "icon": "fas fa-handshake",
+      "title": "Freelance Projects",
+      "description": "Available for custom development projects and consulting. Delivering high-quality solutions tailored to your specific business needs.",
+      "tags": [
+        "Custom Solutions",
+        "Project Management",
+        "24/7 Support"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Safe Space AI Assistant",
+      "description": "An intelligent safety companion leveraging advanced AI for real-time distress detection and emergency response, designed specifically for solo travelers and students.",
+      "image": "assets/safe_space.jpg",
+      "tech": [
+        "AI/ML",
+        "Supabase",
+        "JavaScript",
+        "HTML & CSS"
+      ],
+      "badge": {
+        "text": "Featured",
+        "type": "featured"
+      },
+      "links": {
+        "github": "#",
+        "live": "https://safespace-2-0.vercel.app/"
+      }
+    },
+    {
+      "title": "Fresh & Fast",
+      "description": "canteen pre-order system that eliminates waiting times through intelligent queue management and real-time order processing.",
+      "image": "assets/fresh&fast.png",
+      "tech": [
+        "Node.js",
+        "Supabase",
+        "React",
+        "GEN AI"
+      ],
+      "badge": {
+        "text": "Award Winner",
+        "type": "award"
+      },
+      "links": {
+        "github": "#",
+        "live": "https://freshandfastgmit.netlify.app/"
+      }
+    },
+    {
+      "title": "Portfolio",
+      "description": "A sophisticated portfolio website featuring premium design elements, smooth animations, and an immersive user experience.",
+      "image": "assets/portfolio.png",
+      "tech": [
+        "HTML5",
+        "CSS",
+        "JavaScript",
+        "Canvas"
+      ],
+      "badge": {
+        "text": "Live",
+        "type": "live"
+      },
+      "links": {
+        "github": "https://github.com/Sayan1776/Portfolio-Sayan",
+        "live": "#"
+      }
+    }
+  ],
+  "education": {
+    "timeline": [
+      {
+        "degree": "B.Tech in Electronics & Communication Engineering",
+        "institution": "Maulana Abul Kalam Azad University of Technology",
+        "duration": "2024 – 2028 (Expected)",
+        "status": "Current",
+        "icon": "fas fa-graduation-cap",
+        "achievements": [
+          {
+            "icon": "fas fa-star",
+            "text": "Top 15% in programming and development in my batch"
+          },
+          {
+            "icon": "fas fa-trophy",
+            "text": "Freshers certificate at TechFest '24 Hackathon at our 1st year"
+          }
+        ]
+      }
+    ],
+    "certifications": [
+      {
+        "title": "Generative AI Mastermind Workshop",
+        "issuer": "Outskill • May 2025",
+        "description": "Comprehensive certification covering advanced Generative AI applications, prompt engineering, and implementation strategies for real-world solutions.",
+        "badge": "Certified",
+        "icon": "fas fa-robot",
+        "skills": [
+          "AI/ML",
+          "Prompt Engineering",
+          "Implementation"
+        ]
+      },
+      {
+        "title": "Certificate of Excellence – BYTESTORM 1.0",
+        "issuer": "GMIT • March 2025",
+        "description": "Team recognition for outstanding technical implementation and presentation of an end-to-end smart website solution.",
+        "badge": "Excellence",
+        "icon": "fas fa-award",
+        "skills": [
+          "Full-Stack",
+          "Team Leadership",
+          "Presentation"
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "cards": [
+      {
+        "icon": "fas fa-envelope",
+        "title": "Email",
+        "isLink": true,
+        "text": "685sayan@gmail.com",
+        "link": "mailto:685sayan@gmail.com",
+        "subtext": "Best way to reach me"
+      },
+      {
+        "icon": "fab fa-linkedin",
+        "title": "LinkedIn",
+        "isLink": true,
+        "text": "linkedin.com/in/sayan-paul-96531632a",
+        "link": "https://www.linkedin.com/in/sayan-paul-96531632a",
+        "subtext": "Professional network"
+      },
+      {
+        "icon": "fab fa-github",
+        "title": "GitHub",
+        "isLink": true,
+        "text": "github.com/Sayan1776",
+        "link": "https://github.com/Sayan1776",
+        "subtext": "View my projects"
+      },
+      {
+        "icon": "fas fa-phone",
+        "title": "Phone",
+        "isLink": false,
+        "text": "+91 8101857760",
+        "subtext": "Available 9 AM - 6 PM"
+      },
+      {
+        "icon": "fas fa-map-marker-alt",
+        "title": "Location",
+        "isLink": false,
+        "text": "West Bengal, India",
+        "subtext": "Open to remote work"
+      }
+    ]
+  }
+}
